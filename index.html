@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perpustakaan Kampus</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand-wrap">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <a href="#hero" class="brand">Perpustakaan Kampus</a>
+    </div>
+
+    <div class="header-right">
+      <nav aria-label="Navigasi">
+        <a href="#ringkasan">Ringkasan</a>
+        <a href="#katalog">Katalog</a>
+        <a href="#jadwal">Jadwal</a>
+        <a href="#formulir">Formulir</a>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Ganti mode tema" title="Ganti mode tema">
+        ☀
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="badges">
+        <span class="badge badge-accent">✓ Terbuka untuk Mahasiswa</span>
+        <span class="badge">◷ Open 24/7 Digital</span>
+        <span class="badge">◎ Kota Tanjungpinang</span>
+      </div>
+      <h1>Perpustakaan Kampus</h1>
+      <p>Temukan buku dan sumber digital yang mendukung perkuliahan.</p>
+      <div class="hero-pills">
+        <span class="pill">Peminjaman Mudah</span>
+        <span class="pill">E-Book &amp; Jurnal</span>
+        <span class="pill">Teknologi Web</span>
+      </div>
+    </section>
+
+    <div class="layout-grid">
+      <div class="side-col">
+        <section id="ringkasan" class="box">
+          <h2>Ringkasan</h2>
+          <p>Akses panduan peminjaman, koleksi teknologi web, referensi digital, jadwal layanan, dan form tanya jawab.</p>
+        </section>
+
+        <section id="formulir" class="box">
+          <h2>Formulir Minat</h2>
+          <form id="form" novalidate>
+            <div class="form-row">
+              <div>
+                <label for="nama">Nama</label>
+                <input id="nama" type="text" placeholder="Nama" />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="Email" />
+              </div>
+            </div>
+
+            <label for="topik">Topik</label>
+            <select id="topik">
+              <option value="">Topik</option>
+              <option value="peminjaman">peminjaman</option>
+              <option value="rekomendasi buku">rekomendasi buku</option>
+              <option value="akses digital">akses digital</option>
+            </select>
+
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" rows="3" placeholder="Pesan"></textarea>
+
+            <button type="submit">Kirim</button>
+            <p id="feedback" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+
+      <div class="main-col">
+        <section id="katalog" class="box">
+          <h2>Katalog</h2>
+          <div class="controls">
+            <label for="cari" class="sr-only">Cari</label>
+            <input id="cari" type="search" placeholder="Cari..." />
+            <button type="button" class="filter active" data-cat="Semua">Semua</button>
+            <button type="button" class="filter" data-cat="Layanan">Layanan</button>
+            <button type="button" class="filter" data-cat="Koleksi">Koleksi</button>
+            <button type="button" class="filter" data-cat="Digital">Digital</button>
+            <button type="button" id="reset">Reset</button>
+          </div>
+
+          <div class="grid">
+            <article class="card" data-cat="Layanan">
+              <small>Layanan</small>
+              <h3>Peminjaman buku</h3>
+              <p>Lihat panduan peminjaman dan pengembalian koleksi.</p>
+            </article>
+            <article class="card" data-cat="Koleksi">
+              <small>Koleksi</small>
+              <h3>Buku teknologi web</h3>
+              <p>Temukan referensi HTML, CSS, JavaScript, dan perancangan web.</p>
+            </article>
+            <article class="card" data-cat="Digital">
+              <small>Digital</small>
+              <h3>Referensi digital</h3>
+              <p>Dapatkan informasi akses e-book dan jurnal.</p>
+            </article>
+          </div>
+          <p id="kosong" hidden>Tidak ada kartu yang cocok.</p>
+        </section>
+
+        <section id="jadwal" class="box">
+          <h2>Jadwal Layanan</h2>
+          <table>
+            <thead>
+              <tr><th>Layanan</th><th>Hari</th><th>Jam</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Peminjaman buku</td><td>Senin–Jumat</td><td>08.00–16.00</td></tr>
+              <tr><td>Pengembalian</td><td>Senin–Jumat</td><td>08.00–16.00</td></tr>
+              <tr><td>Konsultasi referensi</td><td>Rabu–Jumat</td><td>10.00–14.00</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2026 Perpustakaan Kampus</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
